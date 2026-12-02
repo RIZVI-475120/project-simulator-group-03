@@ -1,0 +1,3 @@
+As a Manager,
+I want to generate and export reports for a date range,
+So that I can share results with higher management.

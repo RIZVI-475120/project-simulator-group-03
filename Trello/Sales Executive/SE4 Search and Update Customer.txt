@@ -1,0 +1,3 @@
+As a Sales Executive,
+I want to search and update customers by name, phone, or company,
+So that I can find and correct a customer record quickly.

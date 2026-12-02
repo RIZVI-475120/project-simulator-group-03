@@ -1,0 +1,3 @@
+As a Manager,
+I want to view the sales and support dashboard,
+So that I can monitor the performance of the team.

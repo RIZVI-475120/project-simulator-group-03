@@ -1,0 +1,3 @@
+As a Customer,
+I want to update my profile and contact information,
+So that the company always has my correct details.

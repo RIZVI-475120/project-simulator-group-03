@@ -1,0 +1,3 @@
+As a Sales Executive,
+I want to convert a won lead into a customer,
+So that the new customer is managed in the CRM.

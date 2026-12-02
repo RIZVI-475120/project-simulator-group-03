@@ -1,0 +1,3 @@
+As a Support Agent,
+I want to view the tickets assigned to me,
+So that I can work on them by priority.

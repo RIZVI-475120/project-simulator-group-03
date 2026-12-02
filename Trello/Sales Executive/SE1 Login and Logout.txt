@@ -1,0 +1,3 @@
+As a Sales Executive,
+I want to login with my valid email and password,
+So that I can use the features of my role.

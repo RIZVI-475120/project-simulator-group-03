@@ -1,0 +1,3 @@
+As a Sales Executive,
+I want to set follow-up reminders for leads,
+So that I do not forget to contact a customer.

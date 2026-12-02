@@ -1,0 +1,3 @@
+As a Sales Executive,
+I want to move a deal through the pipeline stages,
+So that I can track the progress of each sale.

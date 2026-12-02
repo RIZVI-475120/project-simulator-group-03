@@ -1,0 +1,3 @@
+As a Sales Executive,
+I want to record calls, emails, and meetings with a customer,
+So that the full interaction history is available to the team.

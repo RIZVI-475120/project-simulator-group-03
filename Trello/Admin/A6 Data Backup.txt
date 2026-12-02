@@ -1,0 +1,3 @@
+As an Admin,
+I want to take a backup of the CRM database,
+So that data can be restored after any failure.

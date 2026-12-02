@@ -1,0 +1,3 @@
+As a Support Agent,
+I want to view a customer's past tickets and interactions,
+So that I can understand the problem quickly.

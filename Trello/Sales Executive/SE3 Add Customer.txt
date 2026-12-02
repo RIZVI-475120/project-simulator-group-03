@@ -1,0 +1,3 @@
+As a Sales Executive,
+I want to add a new customer with contact and company details,
+So that all customer information is stored in one place.

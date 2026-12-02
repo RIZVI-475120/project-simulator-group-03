@@ -1,0 +1,3 @@
+As an Admin,
+I want to view the activity log of all users,
+So that I can monitor actions and detect misuse.

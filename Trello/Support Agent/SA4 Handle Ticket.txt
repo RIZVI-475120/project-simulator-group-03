@@ -1,0 +1,3 @@
+As a Support Agent,
+I want to reply to a ticket and update its status,
+So that the customer is informed about the solution.

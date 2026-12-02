@@ -1,0 +1,3 @@
+As a Manager,
+I want to create customer segments and send email or SMS campaigns,
+So that I can promote offers to the right customers.

@@ -1,0 +1,3 @@
+As a Manager,
+I want to assign leads and tickets to team members,
+So that work is shared fairly in the team.

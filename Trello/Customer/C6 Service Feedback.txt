@@ -1,0 +1,3 @@
+As a Customer,
+I want to rate the service after my ticket is closed,
+So that the company can improve its service.
